@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom right, #80e0d0, #a0c4ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.screen {
+    width: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hidden {
+    display: none;
+}
+
+.card {
+    background: #1e1e2f;
+    color: white;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    width: 100%;
+}
+
+.yuji2-img {
+    width: 70%;
+    height:25%;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+button {
+    width: 95%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #3cc9a7;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background: #2ab296;
+}
+
+/* GENDER SELECTION BUTTONS */
+.gender-selection {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.gender-selection button {
+    flex: 1;
+    background-color: #3cc9a7;
+    color: white;
+    border: 2px solid #3cc9a7;
+    padding: 10px;
+    margin: 0 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 16px;
+}
+
+.gender-selection button.active {
+    background-color: #34d399;
+    border: 2px solid #fff;
+    box-shadow: 0 0 10px rgba(52, 211, 153, 0.5);
+}
+
+/* BMI RESULT STYLES */
+.bmi-value {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.bmi-table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+.bmi-table th, .bmi-table td {
+    padding: 8px;
+    border-bottom: 1px solid #ccc;
+    text-align: left;
+}
+
+/* HIGHLIGHTED QUOTE */
+.quote {
+    font-style: italic;
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #fff8dc;
+    color: #c47f00;
+    border-left: 5px solid #ffb703;
+    border-radius: 8px;
+    font-size: 14px;
+    text-align: left;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="welcomeScreen" class="screen">
+        <div class="card">
+            <img src="E:\mona\assets\yuji2.jpg" alt="yuji2" class="yuji2-img">
+            <h2>Hey There!</h2>
+            <input type="text" id="userName" placeholder="What's your name?" />
+            <button onclick="goToForm()">Next →</button>
+        </div>
+    </div>
+
+    <div id="formScreen" class="screen hidden">
+        <div class="card">
+            <h2 id="greeting">Hi!</h2>
+            <div class="gender-selection">
+                <button id="maleBtn" onclick="selectGender('Male')">♂ MALE</button>
+                <button id="femaleBtn" onclick="selectGender('Female')">♀ FEMALE</button>
+              </div>              
+            <input type="number" id="age" placeholder="Age" />
+            <input type="number" id="weight" placeholder="Weight (kg)" />
+            <input type="number" id="height" placeholder="Height (m)" />
+            <button onclick="calculateBMI()">Calculate your BMI</button>
+        </div>
+    </div>
+
+    <div id="resultScreen" class="screen hidden">
+        <div class="card">
+            <h2>Your BMI Result</h2>
+            <div class="bmi-value" id="bmiValue">--</div>
+            <p id="bmiCategory">--</p>
+            <p id="genderDisplay">--</p>
+            <p id="bmiQuote" class="quote"></p>
+            
+            <table class="bmi-table">
+                <tr><th>Category</th><th>BMI Range</th></tr>
+                <tr><td>Underweight</td><td>Less than 18.5</td></tr>
+                <tr><td>Normal</td><td>18.5 - 24</td></tr>
+                <tr><td>Overweight</td><td>24 - 29</td></tr>
+                <tr><td>Obese</td><td>Greater than 29</td></tr>
+            </table>
+
+            <button onclick="restart()">Calculate Again</button>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
